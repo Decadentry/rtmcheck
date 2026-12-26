@@ -1,7 +1,7 @@
 # rtmcheck
 
 [![tests](https://github.com/Decadentry/rtmcheck/actions/workflows/tests.yml/badge.svg)](https://github.com/Decadentry/rtmcheck/actions/workflows/tests.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25666133.svg)](https://doi.org/10.5281/zenodo.25666133)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10-3.12](https://img.shields.io/badge/python-3.10--3.12-blue.svg)](pyproject.toml)
 
@@ -215,7 +215,9 @@ Not for individual patient prediction.
 ## How to cite
 
 Hossein Boustani Hezarani. rtmcheck: measurement-error and regression-to-the-mean checks for predicting a
-thresholded change (v1.0.0). Decadentry, 2026. doi:10.5281/zenodo.XXXXXXX. See [CITATION.cff](CITATION.cff).
+thresholded change (v1.0.0). Decadentry, 2026. doi:[10.5281/zenodo.25666133](https://doi.org/10.5281/zenodo.25666133)
+(all versions: [10.5281/zenodo.25666132](https://doi.org/10.5281/zenodo.25666132)). Technical note:
+doi:[10.5281/zenodo.25666170](https://doi.org/10.5281/zenodo.25666170). See [CITATION.cff](CITATION.cff).
 
 Please also cite the source paper (Liu et al. 2026, doi:10.1186/s40510-026-00659-6) and NHANES (National
 Center for Health Statistics).
