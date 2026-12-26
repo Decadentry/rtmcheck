@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the source paper (Liu et al. 2026) and NHANES (NCHS) for the blood-pressure demonstration."
+title: "rtmcheck: measurement-error and regression-to-the-mean checks for predicting a thresholded change"
+abstract: "Python library and open analyses for prediction studies whose outcome is a recorded change above a threshold (for example orthodontic relapse, overjet increase > 0.7 mm) and whose predictors contain the first recorded value. Closed-form and simulated AUROC produced by measurement error alone (mathematical coupling / regression to the mean), outcome misclassification and ceiling AUROC, inversion from published summaries with sensitivity to the outcome proportion and recording resolution, replicate-predictor, Oldham and Blomqvist checks on raw data, a scenario analysis of Liu et al. (Prog Orthod 2026) and a real-data demonstration on NHANES 2013-2014 repeated blood-pressure readings. Research and education use only."
+type: software
+authors:
+  - family-names: "Boustani Hezarani"
+    given-names: "Hossein"
+    orcid: "https://orcid.org/0009-0007-8481-0498"
+    affiliation: "Decadentry"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/Decadentry/rtmcheck"
+keywords:
+  - regression to the mean
+  - measurement error
+  - mathematical coupling
+  - orthodontics
+  - relapse
+  - prediction models
+  - dental AI
+references:
+  - type: article
+    title: "Using machine learning to predict relapse following orthodontic class II treatment"
+    authors:
+      - family-names: "Liu"
+        given-names: "Jason"
+      - family-names: "Vassis"
+        given-names: "Stratos"
+      - family-names: "Noeldeke"
+        given-names: "Beatrice"
+      - family-names: "Pedersen"
+        given-names: "Thomas"
+      - family-names: "Küseler"
+        given-names: "Annelise"
+      - family-names: "Pauwels"
+        given-names: "Ruben"
+      - family-names: "Stoustrup"
+        given-names: "Peter"
+    journal: "Progress in Orthodontics"
+    volume: 27
+    year: 2026
+    doi: "10.1186/s40510-026-00659-6"
+  - type: data
+    title: "National Health and Nutrition Examination Survey 2013-2014 (BPX_H, DEMO_H)"
+    authors:
+      - name: "National Center for Health Statistics"
+    year: 2015
+    url: "https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2013"

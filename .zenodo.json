@@ -1,0 +1,13 @@
+{
+  "title": "rtmcheck: measurement-error and regression-to-the-mean checks for predicting a thresholded change",
+  "upload_type": "software",
+  "description": "Python library and open analyses for prediction studies whose outcome is a recorded change above a threshold (for example orthodontic relapse defined as an overjet increase above 0.7 mm) and whose predictors contain the first recorded value. Provides the AUROC that measurement error alone produces through mathematical coupling (regression to the mean), outcome misclassification and ceiling AUROC, inversion from published summary statistics with sensitivity to the outcome proportion and recording resolution, simulation at the study size, replicate-predictor, Oldham and Blomqvist checks on raw data, a scenario analysis of Liu et al., Progress in Orthodontics 2026, and a real-data demonstration on NHANES 2013-2014 repeated blood-pressure readings (public domain, downloaded by script). Research and education use only; not a medical device.",
+  "creators": [
+    {"name": "Boustani Hezarani, Hossein", "affiliation": "Decadentry", "orcid": "0009-0007-8481-0498"}
+  ],
+  "keywords": ["regression to the mean", "measurement error", "mathematical coupling", "orthodontics", "relapse", "prediction models", "dental AI"],
+  "license": "MIT",
+  "related_identifiers": [
+    {"identifier": "10.1186/s40510-026-00659-6", "relation": "references", "resource_type": "publication-article"}
+  ]
+}

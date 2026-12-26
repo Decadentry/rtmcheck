@@ -1,0 +1,191 @@
+{
+  "source": "NHANES 2013-2014 BPX_H + DEMO_H (NCHS, public domain), adults 18+ with three systolic readings",
+  "n": 5277,
+  "mean_age": 47.05173393973849,
+  "means": [
+    122.42410460488914,
+    122.1190070115596,
+    121.66837218116353
+  ],
+  "sds": [
+    17.84793218981643,
+    17.608050830670763,
+    17.516545039930257
+  ],
+  "error_sd_from_readings_2_3": 3.7434348694998136,
+  "error_sd_from_readings_1_3": 4.230495751545666,
+  "error_sd_from_readings_1_2": 3.893784934223015,
+  "variances": [
+    318.54868345228545,
+    310.0434540554853,
+    306.82935013590526
+  ],
+  "covariances_12_13_23": [
+    299.13450763990335,
+    294.7919224902494,
+    294.4230974735083
+  ],
+  "all_even": true,
+  "p_change_zero": 0.1563388288800455,
+  "proportions": [
+    {
+      "threshold": 0,
+      "p": 0.4021224180405533
+    },
+    {
+      "threshold": 2,
+      "p": 0.24635209399279895
+    },
+    {
+      "threshold": 4,
+      "p": 0.14136820162971386
+    }
+  ],
+  "analyses": [
+    {
+      "n": 5277,
+      "threshold": 0.0,
+      "p_outcome": 0.4021224180405533,
+      "mean_x1": 122.42410460488914,
+      "sd_x1": 17.84793218981643,
+      "mean_change": -0.3050975933295433,
+      "sd_change": 5.506643462942218,
+      "corr_x1_change": -0.19753501637321427,
+      "oldham_r": -0.04409622031324141,
+      "err_sd": 3.7434348694998136,
+      "auroc_low_x1": [
+        0.5805859974219221,
+        0.5644680735065893,
+        0.5965392197206534
+      ],
+      "auroc_low_replicate": [
+        0.49095335112794647,
+        0.4749008201753272,
+        0.5067620494524945
+      ],
+      "model_auroc_low_x1": 0.5898816081284203,
+      "model_null_auroc_low_x1": 0.5647809617546823,
+      "model_r_true": -0.20422574564866874,
+      "blomqvist": [
+        -0.06094571040752769,
+        -0.01773479065369372
+      ],
+      "misclassification": {
+        "p_true": 0.19456148486156188,
+        "p_recorded": 0.4063267684604668,
+        "sensitivity": 0.5622649626257278,
+        "specificity": 0.6313416147037143,
+        "ppv": 0.2692293850798454,
+        "share_recorded_positive_truly_positive": 0.2692293850798454,
+        "corr_true_recorded_change": 0.2751994073474348
+      },
+      "n_input": 5277,
+      "model_threshold": 1.0,
+      "note": ""
+    },
+    {
+      "n": 5277,
+      "threshold": 2.0,
+      "p_outcome": 0.24635209399279895,
+      "mean_x1": 122.42410460488914,
+      "sd_x1": 17.84793218981643,
+      "mean_change": -0.3050975933295433,
+      "sd_change": 5.506643462942218,
+      "corr_x1_change": -0.19753501637321427,
+      "oldham_r": -0.04409622031324141,
+      "err_sd": 3.7434348694998136,
+      "auroc_low_x1": [
+        0.5766292721610801,
+        0.5593107555946694,
+        0.594210160345061
+      ],
+      "auroc_low_replicate": [
+        0.4796707994042668,
+        0.4624187781667666,
+        0.4978997649948743
+      ],
+      "model_auroc_low_x1": 0.5934888053824654,
+      "model_null_auroc_low_x1": 0.5674134006486172,
+      "model_r_true": -0.20422574564866874,
+      "blomqvist": [
+        -0.06094571040752769,
+        -0.01773479065369372
+      ],
+      "misclassification": {
+        "p_true": 0.014592791068619732,
+        "p_recorded": 0.27418586046262416,
+        "sensitivity": 0.5400481110601286,
+        "specificity": 0.7297512654695169,
+        "ppv": 0.02874258081144735,
+        "share_recorded_positive_truly_positive": 0.02874258081144735,
+        "corr_true_recorded_change": 0.2751994073474348
+      },
+      "n_input": 5277,
+      "model_threshold": 3.0,
+      "note": ""
+    }
+  ],
+  "subsample_n300": [
+    {
+      "threshold": 0.0,
+      "reading1": {
+        "median": 0.5810361754387449,
+        "p2_5": 0.517569823423767,
+        "p97_5": 0.6424395632268047
+      },
+      "reading3": {
+        "median": 0.49173180399575644,
+        "p2_5": 0.42804594850392264,
+        "p97_5": 0.556343171363573
+      }
+    },
+    {
+      "threshold": 2.0,
+      "reading1": {
+        "median": 0.5778737539935015,
+        "p2_5": 0.5032373646421846,
+        "p97_5": 0.6471498447204969
+      },
+      "reading3": {
+        "median": 0.48026315789473684,
+        "p2_5": 0.4065680388126787,
+        "p97_5": 0.5488938296003514
+      }
+    }
+  ],
+  "error_sd_by_level_tertile": {
+    "readings_2_3": [
+      3.5272322895152426,
+      3.6340847690756433,
+      4.042908330664351
+    ],
+    "readings_1_3": [
+      3.787673209341054,
+      4.014995271411911,
+      4.794917500011438
+    ]
+  },
+  "error_sd_sensitivity_threshold_ge2": [
+    {
+      "pair": "2-3",
+      "err_sd": 3.7434348694998136,
+      "feasible": true,
+      "r_true": -0.20422574564866874,
+      "fitted_auroc_x1": 0.5898816081284203,
+      "null_auroc_x1": 0.5647809617546823,
+      "fitted_auroc_replicate": 0.5249331400030801
+    },
+    {
+      "pair": "1-2",
+      "err_sd": 3.893784934223015,
+      "feasible": false,
+      "note": "equal-error model cannot be fitted: error alone exceeds the observed coupling or change variance"
+    },
+    {
+      "pair": "1-3",
+      "err_sd": 4.230495751545666,
+      "feasible": false,
+      "note": "equal-error model cannot be fitted: error alone exceeds the observed coupling or change variance"
+    }
+  ]
+}
